@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#211d35">
+  <meta name="description" content="A highly unofficial investigation by the Chaos Department.">
+  <title>CHAOS DEPARTMENT — Case #001</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Chaos Department home"><span class="brand-mark">✳</span> CHAOS<span>DEPT.</span></a>
+    <span class="case-tag">CASE FILE / 001</span>
+  </header>
+
+  <main>
+    <section class="screen active" id="home" aria-labelledby="hero-title">
+      <div class="hero-stamp">TOP SECRET-ish <span>✦</span></div>
+      <p class="eyebrow">THE VERY UNOFFICIAL</p>
+      <h1 id="hero-title">CHAOS<br><span class="outline">DEPART</span><span class="pink">MENT.</span></h1>
+      <div class="hero-card">
+        <div class="card-top"><span>NOTICE OF INVESTIGATION</span><span class="blinking">● LIVE</span></div>
+        <p>A suspiciously interesting human has been detected in the vicinity.</p>
+        <p class="small">Our highly underqualified team requires your cooperation.</p>
+        <button class="button button-primary" data-go="scanner">ENTER THE INVESTIGATION <span>↗</span></button>
+      </div>
+      <div class="sticker sticker-star">100%<br><small>UNSERIOUS</small></div>
+      <div class="sticker sticker-smile">:)</div>
+      <p class="scroll-note">SCROLLING IS OPTIONAL. CHAOS IS NOT.</p>
+    </section>
+
+    <section class="screen" id="scanner" aria-labelledby="scanner-title">
+      <div class="section-kicker">01 / SUBJECT ANALYSIS</div>
+      <h2 id="scanner-title">Let's run a<br><span class="pink">totally real</span> scan.</h2>
+      <p class="lead">Please remain dramatically still while our extremely advanced calculator does its thing.</p>
+      <div class="scanner-panel">
+        <div class="scanner-face"><span class="scan-heart">♥</span><div class="scan-line"></div></div>
+        <div class="scan-status" id="scanStatus">AWAITING SUBJECT...</div>
+        <div class="progress-track"><div class="progress-fill" id="scanProgress"></div></div>
+        <button class="button button-dark" id="scanButton">START VERY SCIENTIFIC SCAN</button>
+        <div class="scan-result hidden" id="scanResult">
+          <p class="eyebrow">OFFICIAL-ISH RESULTS</p>
+          <div class="stat"><span>Chaotic energy</span><b>99.8%</b></div>
+          <div class="stat"><span>Random plot twists</span><b>MAXIMUM</b></div>
+          <div class="stat"><span>Seriousness detected</span><b>404 NOT FOUND</b></div>
+          <p class="result-note">Conclusion: a rare specimen. Please do not attempt to make sense of the subject.</p>
+          <button class="text-button" data-go="quiz">Proceed to questioning →</button>
+        </div>
+      </div>
+      <button class="back-link" data-go="home">← Back to lobby</button>
+    </section>
+
+    <section class="screen" id="quiz" aria-labelledby="quiz-title">
+      <div class="section-kicker">02 / QUESTIONING ROOM</div>
+      <h2 id="quiz-title">A few questions.<br><span class="pink">No pressure.</span></h2>
+      <div class="quiz-card">
+        <div class="quiz-progress"><span id="quizCount">QUESTION 01 / 04</span><span id="quizDots">● ○ ○ ○</span></div>
+        <h3 id="questionText">If a penguin walked into your room, what would you do?</h3>
+        <div class="answers" id="answerList"></div>
+        <p class="quiz-feedback" id="quizFeedback" aria-live="polite"></p>
+      </div>
+      <button class="back-link" data-go="scanner">← Back</button>
+    </section>
+
+    <section class="screen" id="evidence" aria-labelledby="evidence-title">
+      <div class="section-kicker">03 / EVIDENCE ROOM</div>
+      <h2 id="evidence-title">Exhibit A:<br><span class="pink">you being you.</span></h2>
+      <p class="lead">A few highly questionable observations collected by the department.</p>
+      <div class="evidence-grid">
+        <article class="evidence-card rotate-left"><span class="evidence-no">EVIDENCE 001</span><div class="evidence-icon">🧃</div><h3>Certified yapper</h3><p>Can turn a two-minute story into a limited series. Respect.</p></article>
+        <article class="evidence-card rotate-right"><span class="evidence-no">EVIDENCE 002</span><div class="evidence-icon">🛸</div><h3>Plot twist generator</h3><p>Even the writers have no idea what happens next.</p></article>
+        <article class="evidence-card rotate-right"><span class="evidence-no">EVIDENCE 003</span><div class="evidence-icon">✨</div><h3>Unexpectedly iconic</h3><p>Unclear how. Unclear why. The evidence is overwhelming.</p></article>
+        <article class="evidence-card rotate-left"><span class="evidence-no">EVIDENCE 004</span><div class="evidence-icon">🧠</div><h3>Brain tabs: 37</h3><p>At least 36 are playing different songs simultaneously.</p></article>
+      </div>
+      <button class="button button-primary" data-go="achievements">View your achievements ↗</button>
+      <button class="back-link" data-go="quiz">← Back</button>
+    </section>
+
+    <section class="screen" id="achievements" aria-labelledby="achievements-title">
+      <div class="section-kicker">04 / ACHIEVEMENT UNLOCKED</div>
+      <h2 id="achievements-title">You did a thing.<br><span class="pink">Several, actually.</span></h2>
+      <div class="achievement-list">
+        <div class="achievement"><span class="achievement-icon">🏆</span><div><b>Professional Yapper</b><small>For outstanding conversational chaos</small></div><span class="unlocked">UNLOCKED</span></div>
+        <div class="achievement"><span class="achievement-icon">🌀</span><div><b>Walking Plot Twist</b><small>Predictability has left the chat</small></div><span class="unlocked">UNLOCKED</span></div>
+        <div class="achievement"><span class="achievement-icon">💫</span><div><b>Certified Vibe Disruptor</b><small>Normal levels were never an option</small></div><span class="unlocked">UNLOCKED</span></div>
+      </div>
+      <div class="points-box"><span>YOUR CHAOS SCORE</span><strong id="chaosScore">500</strong><small>points. Entirely made up. Still impressive.</small></div>
+      <button class="button button-primary" data-go="secret">Open the suspicious envelope ↗</button>
+      <button class="back-link" data-go="evidence">← Back</button>
+    </section>
+
+    <section class="screen final-screen" id="secret" aria-labelledby="secret-title">
+      <div class="section-kicker">05 / FINAL TRANSMISSION</div>
+      <div class="envelope-wrap">
+        <div class="envelope" id="envelope">
+          <div class="envelope-flap"></div><div class="envelope-heart">♥</div>
+        </div>
+        <p class="tap-hint">TAP THE ENVELOPE TO OPEN</p>
+      </div>
+      <div class="final-letter hidden" id="finalLetter">
+        <p class="eyebrow">CASE CLOSED • MESSAGE FROM THE DEPARTMENT</p>
+        <h2 id="secret-title">One last thing...</h2>
+        <p class="letter-message" id="letterMessage">Okay, jokes aside — this tiny website was made just to give you a reason to smile. You're genuinely fun to talk to, and I'm glad our paths crossed. Please continue being your wonderfully chaotic self. The department has spoken. 💗</p>
+        <p class="signature">— The totally legitimate Chaos Department<br><span>(okay fine, it's me)</span></p>
+        <button class="button button-dark" id="restartButton">RESTART THE NONSENSE ↻</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><span>CHAOS DEPARTMENT © 2027</span><span>MADE WITH QUESTIONABLE LEVELS OF EFFORT ✳</span></footer>
+  <script src="js/main.js"></script>
+  <script src="js/quiz.js"></script>
+</body>
+</html>
